@@ -4,7 +4,6 @@ import { Download, FolderGit2, Mail, Github, Linkedin, MapPin } from "lucide-rea
 import { profile } from "@/data/portfolio";
 import { SkillsMarquee } from "@/components/sections/SkillsMarquee";
 import profileImg from "../../assets/profile.jpeg";
-import resumePdf from "../../assets/project/resume.pdf";
 
 function Typewriter({ words }: { words: string[] }) {
   const [index, setIndex] = useState(0);
@@ -64,7 +63,7 @@ export function Hero() {
             {profile.summary}
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 22 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.28 }} className="mt-9 flex flex-wrap gap-3">
-            <a href={resumePdf} download="Sakthidevi-S-Resume.pdf" className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5 hover:shadow-[var(--shadow-glow)]"><Download size={17} /> Download Resume</a>
+            <a href="/resume.pdf" target="_blank" rel="noreferrer" type="application/pdf" aria-label="View resume PDF in a new tab" className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5 hover:shadow-[var(--shadow-glow)]"><Download size={17} /> View Resume</a>
             <button type="button" onClick={() => scrollTo("projects")} className="inline-flex items-center gap-2 rounded-full border border-glass-border bg-surface px-6 py-3 text-sm font-semibold transition-all hover:-translate-y-0.5 hover:border-primary/50"><FolderGit2 size={17} /> View Projects</button>
           </motion.div>
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.7, delay: 0.4 }} className="mt-8">
