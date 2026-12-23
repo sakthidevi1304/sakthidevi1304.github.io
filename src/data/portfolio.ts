@@ -163,7 +163,7 @@ export const projects = [
       "API validation via Postman + JUnit unit tests",
     ],
     tech: ["Java", "Spring Boot", "Maven", "H2", "REST APIs", "Postman", "JUnit"],
-    documentation: "#",
+    documentation: "https://sakthidevi1304.github.io/Patient-Medical-Records-Management-System/#workflow",
     image: Patient,
     accent: "primary" as const,
   },
